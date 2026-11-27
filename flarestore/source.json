@@ -310,6 +310,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.6",
+          "buildVersion": "96",
+          "date": "2026-11-27",
+          "size": 7177134,
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Modern.ipa",
+          "localizedDescription": "## Pairing on iOS 27\n\n- Added a manual **\"Import a pairing file\"** option on iOS 27, shown beneath the built-in \"Pair with…\" flow. If that on-device prompt doesn't appear under Developer Mode on your device, you can now pair with a pairing file instead.\n\n## Cleaner install\n\n- Installing a signed app no longer shows a popup — or the old \"trust the certificate in Settings → General → Device Management\" wall of text. iOS's own install prompt and the app landing on your Home Screen are the confirmation.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.5",
           "buildVersion": "95",
           "date": "2026-11-19",
@@ -343,15 +352,6 @@
           "size": 7078891,
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.1/Tetherless-1.2.1-Modern.ipa",
           "localizedDescription": "## Automatic refresh (new)\n\nSet up a **Shortcuts automation** and Tetherless re-signs every sideloaded app — and itself — on a schedule, in the background, **even while your iPhone is locked**. No more manually resigning every 7 days. See **Settings → Automate Refresh** for the one-time setup (Enable LocalDevVPN → Refresh All Apps), and there's a new **Refresh All** button in **Library → Installed** to do it by hand any time.\n\n## Multiple Apple IDs for the App Store\n\nSign several Apple IDs in for downloads and switch between them right in the **Decrypt** tab. Manage them in **Settings → Store Access**. Your main signing Apple ID is still used automatically.\n\n## Fixes\n\n- Version history now loads reliably (including right after a fresh launch), and opens from a clear button instead of a hidden long-press.\n- Fixed a duplicate \"Tetherless\" row in **Installed** after an in-app update.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–25 → **Legacy**.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "90",
-          "date": "2026-11-11",
-          "size": 6904328,
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.0/Tetherless-1.2.0-Modern.ipa",
-          "localizedDescription": "## Tetherless 1.2.0\n\n### New\n- **Manage your Apple ID in the app.** A new **Settings → Developer Account** screen shows your signing certificates, App IDs, and devices — and lets you **revoke a certificate** to free up a slot, without opening the Apple Developer portal or another tool. Certificates created by other tools (Xcode, SideStore, …) are clearly labeled, and revoking the one Tetherless currently signs with warns you first.\n\n### Downloads\n- **Modern** — iOS 26 and later: `Tetherless-1.2.0-Modern.ipa`\n- **Legacy** — iOS 17.4–25: `Tetherless-1.2.0-Legacy.ipa`\n\nNot sure which? iOS 26 or newer → Modern. Otherwise → Legacy.\n",
           "minOSVersion": "26.0"
         }
       ]
