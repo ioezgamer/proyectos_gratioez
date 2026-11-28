@@ -22,6 +22,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.31",
+          "buildVersion": "116",
+          "date": "2026-11-28",
+          "size": 2291693,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "localizedDescription": "Change a file's or folder's permissions in Get Info, Import as Backup of Apps Manager backups works on iOS 27.2.1, and \"Backup was edited\" names the files that changed.",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.30",
           "buildVersion": "115",
           "date": "2026-11-26",
