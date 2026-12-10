@@ -346,6 +346,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.7",
+          "buildVersion": "97",
+          "date": "2026-12-09",
+          "size": 7222267,
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.7/Tetherless-1.2.7-Modern.ipa",
+          "localizedDescription": "## Export your signing certificate\n\n- **Settings → Developer Account → Export** (on the certificate marked \"In use here\") saves your signing certificate as a password-protected **.p12**, together with its **.mobileprovision**, through the share sheet. Use it to reuse the same certificate in another signer instead of spending another of a free Apple ID's few certificate slots. You choose the password. Only the certificate Tetherless created on this iPhone can be exported, and a free-account profile only works for the app it was issued for.\n\n## Pairing fixes\n\n- If pairing completes but the pairing can't be saved, the Pair tab now says so (\"Pairing wasn't saved\") and offers **Pair Again** or importing a pairing file, instead of showing \"Paired\" with no way to connect.\n- A normal on-device iOS 27 pairing is no longer mislabelled \"Pairing file imported\".\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.6",
           "buildVersion": "96",
           "date": "2026-11-27",
@@ -379,15 +388,6 @@
           "size": 7086101,
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.2/Tetherless-1.2.2-Modern.ipa",
           "localizedDescription": "## Optimized for iPhone Duo\n\nTetherless now fills the full inner display on Apple's foldable **iPhone Duo** and adapts as you fold and unfold — instead of running in a letterboxed window. (Modern build; iOS 26 devices are unaffected.)\n\n## Smaller improvements\n\n- **Decrypted files are named clearly** — a decrypted app saves as `AppName-<version>_Decrypted.ipa`, and an exported unsigned IPA as `AppName-<version>_Modified.ipa`, so versions don't collide.\n- **Custom-certificate mode:** the bundle-identifier field is now directly editable (pre-filled with the app's original id) — no more \"Automatic\" toggle that didn't apply in that mode.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "91",
-          "date": "2026-11-12",
-          "size": 7078891,
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.1/Tetherless-1.2.1-Modern.ipa",
-          "localizedDescription": "## Automatic refresh (new)\n\nSet up a **Shortcuts automation** and Tetherless re-signs every sideloaded app — and itself — on a schedule, in the background, **even while your iPhone is locked**. No more manually resigning every 7 days. See **Settings → Automate Refresh** for the one-time setup (Enable LocalDevVPN → Refresh All Apps), and there's a new **Refresh All** button in **Library → Installed** to do it by hand any time.\n\n## Multiple Apple IDs for the App Store\n\nSign several Apple IDs in for downloads and switch between them right in the **Decrypt** tab. Manage them in **Settings → Store Access**. Your main signing Apple ID is still used automatically.\n\n## Fixes\n\n- Version history now loads reliably (including right after a fresh launch), and opens from a clear button instead of a hidden long-press.\n- Fixed a duplicate \"Tetherless\" row in **Installed** after an in-app update.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–25 → **Legacy**.",
           "minOSVersion": "26.0"
         }
       ]
