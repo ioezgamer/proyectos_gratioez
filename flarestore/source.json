@@ -445,6 +445,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.8",
+          "buildVersion": "98",
+          "date": "2026-12-21",
+          "size": 7233786,
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Modern.ipa",
+          "localizedDescription": "## Apple ID sign-in fixed\n\n- Fixed Apple ID sign-in failing with an HTTP 503 error page. Apple's sign-in service started rejecting the device identity string Tetherless sends; it's now sent in the form Apple accepts.\n\n## Faster, more honest import\n\n- Apps you import into the Library (including multi-GB ones) now show up in the Unsigned list right away, instead of appearing seconds later when you switch tabs.\n- The \"Imported\" banner now appears only once the app is actually ready, and says so if the file couldn't be read as an app. A failed or interrupted copy no longer leaves a broken file behind.\n\n## Clearer connection errors\n\n- A \"Connection refused\" while connecting through LocalDevVPN now explains what it means and what to check, and the log records the VPN interfaces to help diagnose it.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.7",
           "buildVersion": "97",
           "date": "2026-12-09",
@@ -478,15 +487,6 @@
           "size": 7128314,
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Modern.ipa",
           "localizedDescription": "## Cleaner, unified lists\n\nFiles, Unsigned, Signed, and Installed now use one consistent grouped list — rows share a single frosted surface instead of each sitting in its own separate card.\n\n## Files browser\n\n- **Filter & sort** — a new control (top-right) to sort by date added, name, size, or kind, and to show only folders, IPAs, images, archives, or text files.\n- Long file and folder names now **wrap** onto up to three lines instead of being cut off at one line.\n- Files and Installed now show when each item was **added / installed**, newest first.\n\n## Signing\n\n- Fixed signing a Mach-O that has **no existing code signature** — Tetherless now adds the signature slot itself, so unsigned binaries sign correctly instead of failing with \"this Mach-O has no existing code signature to replace\".\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.2",
-          "buildVersion": "92",
-          "date": "2026-11-15",
-          "size": 7086101,
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.2/Tetherless-1.2.2-Modern.ipa",
-          "localizedDescription": "## Optimized for iPhone Duo\n\nTetherless now fills the full inner display on Apple's foldable **iPhone Duo** and adapts as you fold and unfold — instead of running in a letterboxed window. (Modern build; iOS 26 devices are unaffected.)\n\n## Smaller improvements\n\n- **Decrypted files are named clearly** — a decrypted app saves as `AppName-<version>_Decrypted.ipa`, and an exported unsigned IPA as `AppName-<version>_Modified.ipa`, so versions don't collide.\n- **Custom-certificate mode:** the bundle-identifier field is now directly editable (pre-filled with the app's original id) — no more \"Automatic\" toggle that didn't apply in that mode.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
           "minOSVersion": "26.0"
         }
       ]
