@@ -481,6 +481,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.9",
+          "buildVersion": "99",
+          "date": "2026-12-26",
+          "size": 7238985,
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.9/Tetherless-1.2.9-Modern.ipa",
+          "localizedDescription": "## Pairing now sticks on iPad (and anywhere else it was getting lost)\n\n- Fixed pairing finishing but then failing with \"Pair-Verify rejected — didn't recognize our identity\", or showing \"Pairing wasn't saved\". On some devices the saved pairing identity could vanish between launches, so the app presented a new one the device had never seen. The identity is now also kept in the app's own storage next to the Keychain, and a failed read can no longer replace it.\n- The Pair tab re-checks the saved pairing every time you come back to the app, and rapid repeat Connect attempts are spaced out so the device isn't hammered.\n\n## Clearer Apple ID sign-in errors\n\n- Stray spaces or invisible characters in the Apple ID field are now removed before signing in.\n- Error `-20970` (\"account information entered incorrectly\") appears *before* your password is checked, so it now says what it really means: Apple doesn't recognise that Apple ID. Check the address and make sure it signs in at appleid.apple.com.\n- Apple's error codes are now recorded in the Diagnostics log.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.8",
           "buildVersion": "98",
           "date": "2026-12-21",
@@ -514,15 +523,6 @@
           "size": 7173542,
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Modern.ipa",
           "localizedDescription": "## Sign much bigger apps — and old universal apps\n\n- **Multi-gigabyte apps** now sign on-device without running out of memory. The whole pipeline — unzip, hash, sign, repackage — streams to and from disk, so even a **3.5 GB** app signs and installs. Large apps also sign **noticeably faster** (each file is hashed once per sign).\n- **Older 32/64-bit \"universal\" apps** now sign correctly — Tetherless keeps the 64-bit slice your device actually runs and drops the dead 32-bit one.\n\n## Decryption improvements\n\n- A decrypted app is now saved as a **clean, fully-decrypted build**, so it sideloads with **any** tool, not just Tetherless.\n- Apps with tiny helper frameworks (e.g. Firebase's) no longer stop the decrypt partway through.\n\n## Clearer errors\n\n- When signing can't finish, Tetherless shows the **actual reason** instead of a generic \"check Diagnostics\" message.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.3",
-          "buildVersion": "93",
-          "date": "2026-11-18",
-          "size": 7128314,
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Modern.ipa",
-          "localizedDescription": "## Cleaner, unified lists\n\nFiles, Unsigned, Signed, and Installed now use one consistent grouped list — rows share a single frosted surface instead of each sitting in its own separate card.\n\n## Files browser\n\n- **Filter & sort** — a new control (top-right) to sort by date added, name, size, or kind, and to show only folders, IPAs, images, archives, or text files.\n- Long file and folder names now **wrap** onto up to three lines instead of being cut off at one line.\n- Files and Installed now show when each item was **added / installed**, newest first.\n\n## Signing\n\n- Fixed signing a Mach-O that has **no existing code signature** — Tetherless now adds the signature slot itself, so unsigned binaries sign correctly instead of failing with \"this Mach-O has no existing code signature to replace\".\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
           "minOSVersion": "26.0"
         }
       ]
