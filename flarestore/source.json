@@ -22,6 +22,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.94",
+          "buildVersion": "163",
+          "date": "2026-12-27",
+          "size": 4429123,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "localizedDescription": "Folders in your photo, music and ringtone libraries can no longer be deleted. Delete from Photos leaves no thumbnail behind. Videos open without controls over them, and Check hotd0g replaces hotd0g Local Setup. The Log names each app the Cache Cleaner cleaned.",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.93",
           "buildVersion": "162",
           "date": "2026-12-25",
@@ -481,6 +490,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.10",
+          "buildVersion": "100",
+          "date": "2026-12-27",
+          "size": 7288546,
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Modern.ipa",
+          "localizedDescription": "## Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with `-20970` (\"Your account information was entered incorrectly\") or `-29004` (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.9",
           "buildVersion": "99",
           "date": "2026-12-26",
@@ -514,15 +532,6 @@
           "size": 7177134,
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Modern.ipa",
           "localizedDescription": "## Pairing on iOS 27\n\n- Added a manual **\"Import a pairing file\"** option on iOS 27, shown beneath the built-in \"Pair with…\" flow. If that on-device prompt doesn't appear under Developer Mode on your device, you can now pair with a pairing file instead.\n\n## Cleaner install\n\n- Installing a signed app no longer shows a popup — or the old \"trust the certificate in Settings → General → Device Management\" wall of text. iOS's own install prompt and the app landing on your Home Screen are the confirmation.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.5",
-          "buildVersion": "95",
-          "date": "2026-11-19",
-          "size": 7173542,
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Modern.ipa",
-          "localizedDescription": "## Sign much bigger apps — and old universal apps\n\n- **Multi-gigabyte apps** now sign on-device without running out of memory. The whole pipeline — unzip, hash, sign, repackage — streams to and from disk, so even a **3.5 GB** app signs and installs. Large apps also sign **noticeably faster** (each file is hashed once per sign).\n- **Older 32/64-bit \"universal\" apps** now sign correctly — Tetherless keeps the 64-bit slice your device actually runs and drops the dead 32-bit one.\n\n## Decryption improvements\n\n- A decrypted app is now saved as a **clean, fully-decrypted build**, so it sideloads with **any** tool, not just Tetherless.\n- Apps with tiny helper frameworks (e.g. Firebase's) no longer stop the decrypt partway through.\n\n## Clearer errors\n\n- When signing can't finish, Tetherless shows the **actual reason** instead of a generic \"check Diagnostics\" message.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
           "minOSVersion": "26.0"
         }
       ]
