@@ -22,6 +22,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.95",
+          "buildVersion": "164",
+          "date": "2026-12-28",
+          "size": 4448155,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "localizedDescription": "Favorites follow their app when it gets a new folder. The Cache Cleaner has a Minimum Size that hides small apps. Change and Open unlocks files and folders whose own permissions keep WQ Files out.",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.94",
           "buildVersion": "163",
           "date": "2026-12-27",
