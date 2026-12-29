@@ -113,6 +113,16 @@ def main():
         "tintColor": "#1E8FC7",
         "website": "https://github.com/ioezgamer/proyectos_gratioez/tree/main/flarestore",
         "featuredApps": [wq["bundleIdentifier"], bundle_id],
+        "news": [
+            {
+                "title": "Cyanide Terminus Beta 5",
+                "identifier": "cyanide-terminus-beta-5",
+                "caption": "kolbicz · Notas de la versión en GitHub. Beta experimental con riesgos de inestabilidad.",
+                "date": "2026-12-28",
+                "notify": False,
+                "url": "https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-5"
+            }
+        ],
         "apps": [wq, app]
     }
     contents = json.dumps(feed, ensure_ascii=False, indent=2) + "\n"
