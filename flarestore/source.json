@@ -509,6 +509,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.2.11",
+          "buildVersion": "101",
+          "date": "2027-01-02",
+          "size": 7323316,
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Modern.ipa",
+          "localizedDescription": "## Apple ID sign-in fixed (again)\n\n- Apple started rejecting Tetherless's sign-in on **January 1, 2027** with \"account information entered incorrectly\" (-20970), before your password was even checked. This was an Apple-side change to what it accepts, not a wrong password. Tetherless now sends what Apple expects again. Your sign-in identity is renewed automatically on the next sign-in (you may be asked for a verification code once).\n\n## New: Hide mobileprovision\n\n- A new per-app option in the Sign screen (and an app-wide default in Settings → Default Signing Config). When on, the signed app can't see its own `embedded.mobileprovision` — the file some apps check to tell they were sideloaded and then refuse to run. For apps you own that block sideloading. It hides only that one file from the app and changes nothing else.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.2.10",
           "buildVersion": "100",
           "date": "2026-12-27",
@@ -542,15 +551,6 @@
           "size": 7222267,
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.7/Tetherless-1.2.7-Modern.ipa",
           "localizedDescription": "## Export your signing certificate\n\n- **Settings → Developer Account → Export** (on the certificate marked \"In use here\") saves your signing certificate as a password-protected **.p12**, together with its **.mobileprovision**, through the share sheet. Use it to reuse the same certificate in another signer instead of spending another of a free Apple ID's few certificate slots. You choose the password. Only the certificate Tetherless created on this iPhone can be exported, and a free-account profile only works for the app it was issued for.\n\n## Pairing fixes\n\n- If pairing completes but the pairing can't be saved, the Pair tab now says so (\"Pairing wasn't saved\") and offers **Pair Again** or importing a pairing file, instead of showing \"Paired\" with no way to connect.\n- A normal on-device iOS 27 pairing is no longer mislabelled \"Pairing file imported\".\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.6",
-          "buildVersion": "96",
-          "date": "2026-11-27",
-          "size": 7177134,
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Modern.ipa",
-          "localizedDescription": "## Pairing on iOS 27\n\n- Added a manual **\"Import a pairing file\"** option on iOS 27, shown beneath the built-in \"Pair with…\" flow. If that on-device prompt doesn't appear under Developer Mode on your device, you can now pair with a pairing file instead.\n\n## Cleaner install\n\n- Installing a signed app no longer shows a popup — or the old \"trust the certificate in Settings → General → Device Management\" wall of text. iOS's own install prompt and the app landing on your Home Screen are the confirmation.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.\n",
           "minOSVersion": "26.0"
         }
       ]
